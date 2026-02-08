@@ -1,0 +1,268 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+  background: black;
+  padding: 15px 40px;
+}
+
+.navbar ul {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  list-style: none;
+}
+
+.navbar li {
+  color: white;
+  cursor: pointer;
+}
+
+.navbar select {
+  padding: 5px;
+  border-radius: 4px;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  background: url("/losangels.jpg") center/cover no-repeat;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  color: white;
+  text-align: center;
+}
+
+.content h3 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+/* BAND SECTION */
+.cart {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.cart h6 {
+  color: gray;
+  margin: 10px 0 20px;
+}
+
+.cart p {
+  max-width: 800px;
+  margin: auto;
+  line-height: 26px;
+}
+
+/* BAND MEMBERS */
+.section {
+  display: flex;
+  justify-content: center;
+  padding-bottom: 60px;
+}
+
+.cart-section-image {
+  display: flex;
+  gap: 60px;
+}
+
+.sec1 {
+  text-align: center;
+}
+
+.sec1 img {
+  width: 150px;
+  border-radius: 4px;
+  margin-top: 10px;
+}
+
+/* TOUR DATE */
+.date {
+  background: black;
+  padding: 60px 0;
+}
+
+.tour-date {
+  color: white;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.sold-out {
+  background: white;
+  width: 80%;
+  margin: auto;
+  padding: 20px;
+}
+
+.out,
+.out-1 {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.out button {
+  background: red;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 10px;
+}
+
+.v-hr {
+  flex: 1;
+  height: 1px;
+  border: none;
+  background: #ccc;
+}
+
+.out-1 span {
+  margin-left: auto;
+  background: black;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 50%;
+}
+
+/* TOUR CARDS */
+.cart-date {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.cart-section {
+  background: white;
+  width: 260px;
+}
+
+.cart-section img {
+  width: 100%;
+}
+
+.cart-section .card {
+  padding: 15px;
+}
+
+.cart-section p {
+  line-height: 22px;
+  margin: 10px 0;
+}
+.footer img{
+width: 50px;
+margin-inline: 100px;
+}
+
+.cart-section button {
+  background: black;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* CONTACT */
+.contact {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+/* CONTACT FORM */
+.full {
+  display: flex;
+  justify-content: space-around;
+  padding-bottom: 60px;
+}
+
+.full-right input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.full-right button {
+  background: black;
+  color: white;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+}
+.map img{
+width: 100%;
+}
+.footer {
+  display: block;
+  justify-content: space-between
+  
+
+  
+}
+
+
+
+
+
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .navbar ul {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .cart-section-image {
+    flex-direction: column;
+  }
+
+  .cart-date {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .full {
+    flex-direction: column;
+    gap: 20px;
+    padding: 0 20px 40px;
+  }
+  .map{
+    width: 400px;
+    display: flex;
+    justify-content: center;
+  }
+  .map img{
+    width: 300px;
+  }
+  .footer{
+    width: 400px;
+  }
+  .footer img{
+    width: 60px;
+    margin-top: 20px
+  }
+}
